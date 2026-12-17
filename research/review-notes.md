@@ -1,0 +1,7 @@
+# Research and design review
+
+Public community posts ask for [project suggestions and bulk organization](https://community.openai.com/t/ai-powered-automatic-chat-organisation-into-projects-premium-feature/1390797), [cross-project conversation routing](https://community.openai.com/t/intelligent-cross-project-conversation-routing-in-chatgpt/1407924), and [easier movement of Codex chats](https://community.openai.com/t/support-moving-codex-chats-into-projects-in-web-and-desktop-versions/1421609). They document individual requests and do not establish how widespread the problem is.
+
+Claude, Gemini and DeepSeek reviewed the design from a sanitized description. Their recurring recommendations were to avoid a wrong destination, distinguish similarly named projects and hosts, minimize access to history, and handle rate limits and uncertain outcomes. Claude and Gemini also reviewed feature priorities using paraphrases of the sources above; Claude's direct web search was blocked and Gemini's direct web-search request hit a quota limit. The citations above were found and checked separately, not by those model reviews.
+
+Bulk clustering, acceptance-based learning, background monitoring, automatic cross-project routing, and batch undo were proposed as possible future ideas. They are not features of this skill. This first version focuses on a single current conversation and a user-directed choice.
