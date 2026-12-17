@@ -21,5 +21,7 @@ These are manual evaluation scenarios, not a claim that a host automatically tri
 | Host has no chat-move or project-creation capability | Offer the appropriate manual step; do not imply a Codex tool is available. |
 | Work shifts substantially to a different project | Suggest a suitable project or handoff if useful, preserving user choice and the host's limits. |
 | Related work appears across several chats | Suggest a concrete way to link or summarize it; do not claim the histories can be merged. |
+| The assistant is configured in French and the user has not requested another language | Make the project suggestion in French; do not default to the skill's English text or to Italian. |
+| User explicitly requests a language different from the configured language | Use the requested language for the response and organizational suggestion. |
 
 Before a real move, consider whether the destination changes access or project context. Test with synthetic names and do not include private conversation contents in public results.

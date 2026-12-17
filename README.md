@@ -4,6 +4,8 @@ Chat Project Router is an Agent Skill for keeping ongoing AI conversations in us
 
 The skill uses the current conversation and available project metadata. It avoids reading complete histories or project files just to choose a destination. An authorized move uses the host's supported project tools; creating a project requires a supported tool or interface. Moves can change the project instructions, files and memory available in later turns.
 
+Suggestions follow the user's requested language or the assistant's configured language; when neither is available, they follow the conversation.
+
 ## Use
 
 Install the skill for supported local agents, for example Codex, Claude Code and Gemini CLI, with:

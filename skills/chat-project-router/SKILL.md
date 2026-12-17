@@ -5,6 +5,8 @@ description: Help keep AI conversations and projects organized by suggesting sui
 
 # Chat Project Router
 
+Write suggestions, questions and handoffs in the language explicitly requested by the user; otherwise use the assistant's configured response language, or the current conversation's language when no language setting is available. Do not default to the language of this skill file.
+
 After the first few exchanges, when the user's goal is clear enough to identify substantial continuing work, consider whether this conversation belongs in a project. Keep the suggestion brief and let the user continue their work. Do not interrupt urgent work, trivial questions, or a chat already in a fitting project. If the user declines or defers, respect that choice and do not ask again unless the user reopens the topic or the work materially changes.
 
 As work continues, notice material changes: a different domain or named project, a distinct deliverable, a chat that has shifted to another project, or related work known to be scattered across conversations. When a concrete improvement would help, add a brief, actionable suggestion at a natural pause after addressing the user's request: a more suitable project, a new project, a clearer name, or a short handoff linking related conversations. Explain the reason and allow the user to decline. Keep suggestions proportionate and avoid repeating a rejected proposal. Respect a request to stop organizational suggestions, using persistent preferences only when the host actually supports them. Do not interrupt urgent or sensitive conversations. Do not claim to see other chats or projects without access, and do not promise to merge histories or reorganize content if the host cannot do so.
