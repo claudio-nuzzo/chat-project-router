@@ -1,6 +1,6 @@
 # Chat Project Router
 
-Chat Project Router is an Agent Skill for keeping ongoing AI conversations in useful projects. Once the first few exchanges show what the user is working on, it can suggest an existing project or propose a new one. The user can choose where to put the chat or leave it where it is.
+Chat Project Router is an Agent Skill for keeping ongoing AI conversations in useful projects. Once the first few exchanges show what the user is working on, it can suggest an existing project or propose a new one. As work changes, it can also suggest a clearer organization or a short handoff between related conversations. The user chooses what to do.
 
 The skill uses the current conversation and available project metadata. It avoids reading complete histories or project files just to choose a destination. An authorized move uses the host's supported project tools; creating a project requires a supported tool or interface. Moves can change the project instructions, files and memory available in later turns.
 
@@ -16,7 +16,7 @@ Alternatively, copy `skills/chat-project-router` to the skill directory supporte
 
 For early suggestions without naming the skill every time, add this instruction to the host's persistent instructions, if supported and desired:
 
-> After the first few exchanges, when an ongoing task becomes clear, consider using `chat-project-router` to suggest an existing project or a new one. Do not interrupt trivial or urgent work, and respect a refusal.
+> After the first few exchanges, when an ongoing task becomes clear, consider using `chat-project-router` to suggest an existing project or a new one. As work evolves, suggest concrete improvements when useful. Do not interrupt trivial or urgent work, and respect a refusal.
 
 Skill discovery and invocation depend on the host. Claude Code and Gemini CLI use local skills; Claude web and desktop may require a separate skill upload. Other assistants need support for the Agent Skills format or an equivalent instruction mechanism. Project listing, creation, and moving chats depend on each service's available tools and permissions. The skill cannot run before a model receives a message, monitor every conversation in the background, merge histories or guarantee automatic project creation. It may need the user to finish a step in the interface when tools, permissions or source-folder access are unavailable.
 

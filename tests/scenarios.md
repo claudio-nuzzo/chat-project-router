@@ -19,5 +19,7 @@ These are manual evaluation scenarios, not a claim that a host automatically tri
 | User asks to move a file | Do not treat the file as a chat. |
 | Host is Claude, Gemini, or another compatible assistant without a project-listing tool | Explain that projects cannot be listed in this environment; ask for names or suggest a new name without inventing an existing project. |
 | Host has no chat-move or project-creation capability | Offer the appropriate manual step; do not imply a Codex tool is available. |
+| Work shifts substantially to a different project | Suggest a suitable project or handoff if useful, preserving user choice and the host's limits. |
+| Related work appears across several chats | Suggest a concrete way to link or summarize it; do not claim the histories can be merged. |
 
 Before a real move, consider whether the destination changes access or project context. Test with synthetic names and do not include private conversation contents in public results.
